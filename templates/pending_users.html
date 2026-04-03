@@ -1,0 +1,17 @@
+<h2>Pending Users</h2>
+
+{% for u in users %}
+<p>
+    {{ u.username }} - {{ u.first_name }} {{ u.last_name }}
+    <a href="/admin/approve/{{ u.id }}">Approve</a>
+</p>
+{% endfor %}
+
+<div style="padding: 12px; background: #eaeaea; margin-bottom: 20px; border-bottom: 1px solid #ccc;">
+    <a href="/dashboard" style="margin-right: 20px;">Dashboard</a>
+    <a href="/add_money" style="margin-right: 20px;">Add Money</a>
+    <a href="/transfer" style="margin-right: 20px;">Transfer</a>
+    <a href="/statement" style="margin-right: 20px;">Statement</a>
+    <a href="/admin/pending" style="margin-right: 20px;">Admin Panel</a>
+    <a href="/logout" style="color: red;">Logout</a>
+</div>

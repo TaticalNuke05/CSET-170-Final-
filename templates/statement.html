@@ -1,0 +1,30 @@
+<h2>Bank Statement</h2>
+
+<table border="1">
+    <tr>
+        <th>Type</th>
+        <th>Amount</th>
+        <th>Description</th>
+        <th>Counterparty</th>
+        <th>Date</th>
+    </tr>
+
+    {% for t in txs %}
+    <tr>
+        <td>{{ t.type }}</td>
+        <td>{{ t.amount }}</td>
+        <td>{{ t.description }}</td>
+        <td>{{ t.counterparty }}</td>
+        <td>{{ t.timestamp }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<div style="padding: 12px; background: #eaeaea; margin-bottom: 20px; border-bottom: 1px solid #ccc;">
+    <a href="/dashboard" style="margin-right: 20px;">Dashboard</a>
+    <a href="/add_money" style="margin-right: 20px;">Add Money</a>
+    <a href="/transfer" style="margin-right: 20px;">Transfer</a>
+    <a href="/statement" style="margin-right: 20px;">Statement</a>
+    <a href="/admin/pending" style="margin-right: 20px;">Admin Panel</a>
+    <a href="/logout" style="color: red;">Logout</a>
+</div>
